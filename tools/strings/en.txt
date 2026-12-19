@@ -1,0 +1,220 @@
+app.tagline|Celestial Navigation
+tab.theory|Theory
+tab.cards|Flash Cards
+tab.charts|Charts & Sextant
+tab.test|Test
+tab.about|About
+common.reset|Reset
+common.cancel|Cancel
+topic.sphere|The sphere
+topic.time|Time
+topic.sextant|Sextant
+topic.corrections|Corrections
+topic.charts|Charts
+unit.metres|%@ m
+unit.nm|%@ nm
+field.latitude|Latitude
+field.longitude|Longitude
+field.declination|Declination
+field.lha|Local hour angle (LHA)
+field.gha|Greenwich hour angle (GHA)
+field.ho|Observed altitude (Ho)
+theory.sphere|Celestial sphere
+theory.altitude|Altitude corrections
+theory.lessons|Lessons
+sphere.a11y|Celestial sphere. Altitude %@, azimuth %@.
+sphere.hint|Drag sideways to turn the sphere
+sphere.hc|Altitude (Hc)
+sphere.zn|Azimuth (Zn)
+sphere.triangle.title|The navigational triangle
+sphere.triangle.body|The gold triangle joins the pole (P), your zenith (Z) and the body (X). The red arc is the altitude of the body above your horizon. Solving this triangle gives the altitude and azimuth you would expect to see.
+sphere.below|The body is below your horizon, so you could not take a sight of it. Change the hour angle or the latitude to bring it up.
+alt.inputs|Your sight
+alt.body|Body
+body.sunLower|Sun, lower limb
+body.sunUpper|Sun, upper limb
+body.moonLower|Moon, lower limb
+body.moonUpper|Moon, upper limb
+body.star|Star
+alt.hs|Sextant altitude (Hs)
+alt.ie|Index error
+alt.ie.on|%@′ on the arc
+alt.ie.off|%@′ off the arc
+alt.eye|Height of eye
+alt.sunsd|Semi-diameter (almanac)
+alt.moonhp|Horizontal parallax (almanac)
+alt.working|Working
+alt.name.hs|Sextant altitude
+alt.name.ha|Apparent altitude
+alt.name.ho|Observed altitude
+alt.row.ie|Index correction
+alt.row.dip|Dip
+alt.row.refraction|Refraction
+alt.row.sd|Semi-diameter
+alt.row.parallax|Parallax
+alt.formulas|Formulas
+alt.note|Altitudes are in degrees and h is in metres. Refraction is for 10 °C and 1010 mb. Be careful with sights below 10°, where refraction changes quickly.
+cards.all|All
+cards.practice|Need practice
+cards.mastered|Mastered
+cards.needPractice|Need practice
+cards.markMastered|Mastered
+cards.empty|No cards here. Cards you mark as needing practice will appear in this list.
+cards.shuffle|Shuffle
+cards.reset|Reset cards
+cards.reset.confirm|Clear all your card marks?
+cards.tap|Tap to turn the card
+cards.previous|Previous card
+cards.next|Next card
+charts.sight|Take a sight
+charts.plot|Plotting sheet
+charts.reduce|Sight reduction
+charts.skills|Using the chart
+guide.step|Step %1$lld of %2$lld
+guide.back|Back
+guide.next|Next
+guide.restart|Start again
+guide.1.title|Prepare the sextant
+guide.1.body|Hold the sextant by its frame, never by the index arm or the arc. Check that the index mirror is perpendicular, then check side error. Set the arm to zero, look at the horizon and read the index error. Fit the shades before you point at the Sun.
+guide.1.tip|Check the index error every time you use the sextant. It can change with temperature or a small knock.
+guide.2.title|Find the body and the horizon
+guide.2.body|Set the arm near zero and look at the body through the shades. Swing the index arm out slowly while you lower the sextant, keeping the reflected image in view until the horizon appears behind it.
+guide.2.tip|Never look at the Sun without both sets of shades in place. It can blind you in an instant.
+guide.3.title|Bring it down and rock
+guide.3.body|Turn the micrometer until the lower limb just touches the horizon. Rock the sextant gently from side to side. The body swings in an arc, and the true vertical is at the lowest point. Adjust until it kisses the horizon there.
+guide.3.tip|In a swell, take the sight from the top of a wave, where you see the true horizon.
+guide.4.title|Mark the time
+guide.4.body|At the moment of contact call out "Now!" and note the time in UTC: seconds first, then minutes, then hours. Then read the sextant: degrees on the arc, minutes on the drum.
+guide.4.tip|Take five sights in a few minutes and compare them. One that does not fit the pattern is easy to spot.
+guide.5.title|Work out the position line
+guide.5.body|Correct Hs to Ho. Take GHA and declination from the almanac for your exact time. Choose an assumed position, compute Hc and Zn, and compare Ho with Hc. The difference is the intercept, ready to plot.
+guide.5.tip|If Ho is greater than Hc, plot toward the body. If it is less, plot away.
+trainer.title|Practise the sight
+trainer.body|Adjust the sextant until the lower limb of the Sun just touches the horizon, then check your reading.
+trainer.reading|Sextant reading
+trainer.check|Check
+trainer.new|New Sun
+trainer.good|Good sight. You are within %@′.
+trainer.high|The Sun is dipping into the sea. Your reading is %@′ too high.
+trainer.low|There is a gap above the horizon. Your reading is %@′ too low.
+plot.title|Universal plotting sheet
+plot.scale|Circle radius
+plot.fix|Fix
+plot.nofix|Two crossing lines are needed
+plot.lines|Position lines
+plot.line|Sight %lld
+plot.show|Show this line
+plot.azimuth|Azimuth (Zn)
+plot.intercept|Intercept
+plot.toward|%@ nm toward
+plot.away|%@ nm away
+plot.ap|Assumed position
+plot.note|All lines share one assumed position here. The fix is the best point between them, and it assumes the boat did not move between sights.
+reduce.inputs|Sight data
+reduce.aplat|Assumed latitude
+reduce.aplon|Assumed longitude
+reduce.result|Result
+reduce.large|The intercept is over 30 nm. Check the figures or choose a closer assumed position before you plot it.
+reduce.send|Plot as sight %lld
+reduce.note|Add east longitude and subtract west longitude. If the answer is over 360°, subtract 360°.
+quiz.title|Practice test
+quiz.intro|Ten questions chosen at random, with an explanation after each answer. Aim for 70% or more.
+quiz.start|Start the test
+quiz.best|Best score
+quiz.attempts|Tests taken
+quiz.reset.confirm|Clear your test results?
+quiz.disclaimer|The questions follow the style of Yachtmaster Ocean theory. AstraNav is independent and is not affiliated with or endorsed by the RYA.
+quiz.progress|Question %1$lld of %2$lld
+quiz.right|Correct
+quiz.wrong|Not quite
+quiz.next|Next question
+quiz.finish|See the result
+quiz.passed|Well done. That would be a solid pass.
+quiz.keepgoing|A good start. Read the explanations below and try again.
+quiz.again|Take another test
+quiz.done|Finish
+quiz.review|Your answers
+about.version|Version %@
+about.safety.title|A training aid
+about.safety.body|AstraNav is for learning. Do not rely on it as your only means of navigation. At sea, use a current almanac, official charts and your own judgement.
+about.privacy.title|Private by design
+about.privacy.body|AstraNav collects no data. It has no accounts, no adverts and no tracking, and it works fully offline. Your card marks and test results stay on this device.
+about.licence.title|Free software
+about.licence.body|AstraNav is released under the GNU General Public License, version 3 or later. You may use, study, share and change it. It comes with no warranty.
+about.licence.read|Read the licence
+about.language.title|Language
+about.language.body|AstraNav follows the language of your device. You can choose a different language for this app in Settings.
+about.language.open|Open Settings
+card.celestialSphere|Celestial sphere|An imaginary sphere of any size, centred on the Earth, on which all the stars and planets seem to lie.
+card.zenith|Zenith|The point on the celestial sphere directly above you.
+card.gp|Geographical position (GP)|The point on the Earth directly beneath a body at a given moment.
+card.declination|Declination|The angle of a body north or south of the celestial equator. It equals the latitude of its GP.
+card.celestialEquator|Celestial equator|The plane of the Earth's equator carried out to the celestial sphere.
+card.ecliptic|Ecliptic|The yearly path of the Sun among the stars, tilted about 23.4° to the celestial equator.
+card.aries|First Point of Aries|Where the Sun crosses the celestial equator going north in March. The hour angles of stars are measured from here.
+card.sha|Sidereal hour angle (SHA)|The angle of a star west of Aries. GHA of the star = GHA of Aries + SHA.
+card.polaris|Polaris|The Pole Star, less than 1° from the north celestial pole. Its corrected altitude gives your latitude.
+card.gha|Greenwich hour angle (GHA)|The angle of a body west of the Greenwich meridian, from 0° to 360°.
+card.lha|Local hour angle (LHA)|The angle of a body west of your own meridian. LHA = GHA + east longitude, or − west longitude.
+card.utc|UTC|The time standard used at sea for sights. The almanac is entered with UT, which stays within 0.9 s of UTC.
+card.equationOfTime|Equation of time|The difference between sundial time and mean clock time. It reaches about 16 minutes in early November.
+card.meridianPassage|Meridian passage|The moment a body crosses your meridian. The Sun is then at its highest, at local noon.
+card.chronometer|Chronometer|An accurate clock kept on UTC. What matters is knowing its error and its steady daily rate.
+card.indexMirror|Index mirror|The mirror on the moving index arm. It reflects the body to the horizon mirror.
+card.horizonMirror|Horizon mirror|The fixed mirror, half clear and half silvered on many sextants, that shows the horizon and the body together.
+card.indexError|Index error|The reading when the true and reflected horizons line up. If it is on the arc, take it off. If it is off the arc, add it on.
+card.perpendicularity|Perpendicularity|The index mirror must stand at right angles to the frame. Check it by comparing the arc with its reflection.
+card.sideError|Side error|The horizon mirror is not at right angles to the frame, so a star and its reflection sit side by side at zero.
+card.rocking|Rocking the sextant|Tilting the sextant from side to side to find the lowest point of the swing, where the altitude is truly vertical.
+card.shades|Shades|Dark filters that protect your eyes from the Sun and cut glare from the horizon.
+card.hs|Hs|Sextant altitude: the angle read straight from the sextant, before any correction.
+card.ha|Ha|Apparent altitude: Hs corrected for index error and dip.
+card.ho|Ho|Observed altitude: Ha corrected for refraction, semi-diameter and parallax. This is the true altitude.
+card.dip|Dip|The sea horizon lies below the true horizontal because your eye is above the water. Dip is always subtracted.
+card.refraction|Refraction|The air bends light and makes bodies look higher than they are. It is always subtracted.
+card.semiDiameter|Semi-diameter|Half the width of the Sun or Moon, about 16′. Add it for the lower limb and subtract it for the upper limb.
+card.parallax|Parallax|The difference between an altitude seen from the surface and from the centre of the Earth. It is large for the Moon, up to about 1°.
+card.assumedPosition|Assumed position|A position near your dead reckoning, chosen to make the calculation easy. The intercept is measured from it.
+card.hc|Hc|Computed altitude: the altitude the body would have if you were exactly at the assumed position.
+card.intercept|Intercept|The difference between Ho and Hc in nautical miles. Ho more: toward. Ho less: away.
+card.azimuth|Azimuth (Zn)|The true bearing of the body's GP from you, from 000° to 360°.
+card.lop|Line of position (LOP)|A line somewhere along which you must be. It is drawn at right angles to the azimuth.
+card.runningFix|Running fix|A fix from two sights taken at different times, with the first line moved along by the distance and course you have sailed.
+card.plottingSheet|Universal plotting sheet|A blank chart for any latitude. You draw the meridians to suit, then plot your sights on it.
+card.nauticalMile|Nautical mile|1852 m, very nearly one minute of latitude. That is why altitude differences in minutes become miles.
+quiz.1|The declination of a body is the same as which coordinate of its geographical position?|Latitude|Longitude|Altitude|Azimuth|Declination measures north or south of the celestial equator, just as latitude measures north or south of the equator.
+quiz.2|The true altitude of the Sun is 60°. How far are you from its geographical position?|1800 nm|3600 nm|600 nm|60 nm|The zenith distance is 90° − 60° = 30°. Each degree is 60 nm, so the distance is 1800 nm.
+quiz.3|In the northern hemisphere, the corrected altitude of Polaris is very nearly equal to what?|Your latitude|Your longitude|The declination of the Sun|Your zenith distance|The altitude of the celestial pole equals your latitude. Polaris is less than 1° away, so only a small correction is needed.
+quiz.4|How do you find the GHA of a star?|GHA of Aries + SHA of the star|GHA of the Sun + declination|SHA of the star − longitude|GHA of Aries − declination|The almanac lists GHA for Aries and SHA for each star. Add them, and subtract 360° if the total is larger.
+quiz.5|How much does the GHA of the Sun change in 4 minutes of time?|1°|4°|15°|15′|The Earth turns 15° each hour, which is 1° every 4 minutes.
+quiz.6|Your watch is wrong by 4 seconds. What is the largest error this causes in longitude?|1′|4′|15′|1°|The GHA changes by 1′ every 4 seconds, so your longitude is wrong by up to 1′.
+quiz.7|The GHA is 050° and your longitude is 20° W. What is the LHA?|030°|070°|310°|020°|Subtract west longitude: 50° − 20° = 30°.
+quiz.8|What is the LHA of the Sun at local noon?|0°|90°|180°|270°|At meridian passage the Sun is on your own meridian, so the local hour angle is zero.
+quiz.9|Which time do you use to enter the Nautical Almanac?|Universal Time (UT)|Ship's local time|Standard time of the nearest port|Zone time|The almanac is tabulated for UT. In practice, UTC from a radio or GPS signal is close enough.
+quiz.10|The index error is 2.0′ on the arc. What do you do to the sextant reading?|Subtract 2.0′|Add 2.0′|Subtract 4.0′|Nothing|If it is on, take it off. If it is off, add it on.
+quiz.11|Which sextant adjustment do you check first?|Perpendicularity of the index mirror|Index error|Side error|Dip|Start with the index mirror, then side error, then index error. Each check depends on the one before.
+quiz.12|Why do you rock the sextant when taking a sight?|To make sure the angle is measured vertically|To remove index error|To reduce refraction|To find the azimuth|The body swings in an arc. At its lowest point the sextant is upright and the altitude is correct.
+quiz.13|Before you point the sextant at the Sun, what must you do?|Set the shades for both mirrors|Set the arm to 90°|Remove the telescope|Open all the shades|Unfiltered sunlight through a sextant can permanently damage your eyes in an instant.
+quiz.14|How is the dip correction applied?|Always subtracted|Always added|Added for the lower limb|Only used for the Moon|From above the water you look down to the sea horizon, so the measured angle is always too large.
+quiz.15|Your height of eye is 4 m. What is the dip, using 1.76′ × √h?|3.5′|7.0′|1.8′|4.4′|√4 = 2, and 2 × 1.76′ = 3.5′.
+quiz.16|When is refraction greatest?|When the body is near the horizon|When the body is overhead|At local noon|When the body is due east|Low bodies shine through much more air. Refraction is about 34′ at the horizon and zero overhead.
+quiz.17|For which body is parallax a large correction?|The Moon|Polaris|The Sun|Any star|The Moon is close to us. Its horizontal parallax is about 1°, while that of the Sun is only 0.15′.
+quiz.18|You observe the lower limb of the Sun. How do you apply semi-diameter?|Add it|Subtract it|Ignore it|Double it and subtract|You measured to the bottom edge, so add half the width to reach the centre.
+quiz.19|Ho is 45° 20′ and Hc is 45° 12′. What is the intercept?|8 nm toward|8 nm away|32 nm toward|0.8 nm away|The difference is 8′, which is 8 nm. Ho is greater, so you are closer to the body: toward.
+quiz.20|How is the position line drawn from the intercept?|At right angles to the azimuth|Along the azimuth|Parallel to the meridian|Parallel to the equator|The line is a tiny part of a huge circle around the GP, so it is at right angles to the direction of the GP.
+quiz.21|On a Mercator chart, where do you measure distance?|On the latitude scale, level with your position|On the longitude scale|On any part of the latitude scale|On the compass rose|One minute of latitude is one nautical mile. The scale stretches toward the poles, so use the part level with you.
+quiz.22|A position line from the Sun gives you what?|A line you are on, but not where along it|Your exact position|Only your latitude|Only your longitude|You need a second line from another body, or from the same body later, to get a fix.
+quiz.23|Which angle between two position lines gives the best fix?|90°|10°|30°|180°|Lines that cross at right angles keep the effect of small errors to a minimum.
+quiz.24|At local noon the Sun bears south. Ho is 60° and the declination is 10° N. What is your latitude?|40° N|20° N|50° N|70° N|The zenith distance is 90° − 60° = 30°. With the Sun to the south and north declination, latitude = 30° + 10° = 40° N.
+lesson.sphere|The sky as a sphere|Coordinates for the Earth and the sky|Imagine every star fixed to the inside of a huge sphere with the Earth at its centre. The Earth's equator and poles, carried outward, become the celestial equator and poles.|Every body has a geographical position, the point on the Earth directly beneath it. Its latitude is the declination of the body. Its longitude is given by the Greenwich hour angle, measured west from Greenwich through 360°.|A sextant measures how high a body stands above your horizon. Subtract that from 90° and you have the zenith distance, which is your distance from the GP at 60 nautical miles for each degree. That puts you on a circle around the GP.
+lesson.time|Time and hour angle|Why every second counts|The Earth turns 360° in a day, 15° in an hour and 1′ in 4 seconds. The GP of a star or the Sun races westward at up to 900 knots, so you must know the time to the second.|The almanac gives GHA and declination for each hour of UT, with increments for the minutes and seconds. For stars, take the GHA of Aries and add the SHA of the star.|Your local hour angle is how far west of you the body is. Add your longitude to the GHA if you are east of Greenwich, and subtract it if you are west.
+lesson.altitude|From Hs to Ho|Correcting the sextant altitude|The reading on the sextant is Hs. First take out the index error, then subtract dip for the height of your eye above the sea. The result is the apparent altitude, Ha.|Next subtract refraction, because the air makes every body look too high. For the Sun and Moon, add the semi-diameter if you used the lower limb, or subtract it if you used the upper limb. Add parallax, which matters most for the Moon.|The result is the observed altitude, Ho. Almanac tables combine these steps, but knowing each one helps you catch mistakes. Try the numbers in the Altitude corrections calculator.
+lesson.intercept|The intercept method|From an altitude to a position line|Marcq Saint-Hilaire published this method in 1875. Start by assuming a position close to where you think you are. Compute the altitude Hc and the azimuth Zn that the body would have from there.|Compare your observed altitude with the computed one. Each minute of difference is one nautical mile. If Ho is greater you are closer to the GP, so move toward the body. If Ho is less, move away.|Mark that distance along the azimuth from the assumed position and draw a line at right angles through the point. You are somewhere on that line. Two or more lines from different bodies give a fix.
+lesson.noon|Latitude at noon|The simplest sight of the day|At local noon the Sun is on your meridian, due north or south of you, and at its highest. Start observing a few minutes early and follow it up until it stops climbing. Exact time is not critical for latitude.|Correct the greatest altitude to Ho and subtract it from 90° to get the zenith distance. If your latitude and the declination have the same name and you are nearer the pole than the Sun is, add them.|If the names are opposite, subtract the declination from the zenith distance. If the names are the same but the Sun passes between you and the pole, subtract the zenith distance from the declination.
+lesson.longitude|Longitude by time|Finding your meridian|When the Sun crosses your meridian, its GHA is the same as your west longitude. If you know the exact UT of that moment, the almanac gives your longitude.|The Sun seems to hang still at noon, so the exact moment is hard to see. Take a sight some time before noon, note the time, and wait until the Sun falls back to the same altitude. Noon is close to halfway between the two times.|This method needs an accurate clock and a small correction if the boat is moving fast north or south. An error of 4 seconds moves the result by 1′ of longitude.
+lesson.polaris|Latitude by Polaris|A sight for northern twilight|Polaris stands less than 1° from the north celestial pole, and the altitude of the pole equals your latitude. At twilight, when you can see both star and horizon, a single sight gives a latitude.|Correct Hs to Ho as for any star. Then use the Polaris tables in the almanac: latitude = Ho − 1° + a0 + a1 + a2. The three small values depend on the LHA of Aries, your latitude and the month.|Polaris is not especially bright. Set your approximate latitude on the sextant, face north and look just above the horizon. In the southern hemisphere no bright star marks the pole, so use other stars.
+skill.distance|Measure distance|Open the dividers between two points and take them to the latitude scale at the side of the chart, level with your position. One minute of latitude is one nautical mile. Never use the longitude scale at the top or bottom.
+skill.rose|Use the compass rose|The outer ring shows true directions, and azimuths from a sight are always true. Line up a parallel rule or plotter with the rose and walk it to your assumed position. Apply variation and deviation only for a magnetic compass.
+skill.sheet|Set up a plotting sheet|Label the middle parallel with your latitude. From the centre, measure your latitude as an angle up from the horizontal on the compass circle. Draw the next meridian through the point where that angle meets the circle. The spacing is now right for your latitude.
+skill.plot|Plot a position line|Mark the assumed position. Draw the azimuth through it. Measure the intercept along it, toward the body or away. At that point draw a line at right angles, and label it with the body and the time.
+skill.transfer|Move a line for a running fix|To combine a morning and a noon sight, move the first line along your course by the distance sailed, keeping it parallel. Mark it with double arrowheads. Where it crosses the second line is your running fix.

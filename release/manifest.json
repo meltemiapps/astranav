@@ -1,0 +1,9 @@
+{
+  "app": "AstraNav Celestial Navigation",
+  "bundleId": "com.meltemiapps.astranav",
+  "price": "free",
+  "availability": { "default": "all", "excludedTerritories": ["CHN"] },
+  "languages": ["en", "el", "it", "es", "es-MX", "zh-Hans", "ja"],
+  "privacyLabel": "Data Not Collected",
+  "usesNonExemptEncryption": false
+}

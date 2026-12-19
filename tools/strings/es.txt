@@ -1,0 +1,220 @@
+app.tagline|Navegación astronómica
+tab.theory|Teoría
+tab.cards|Tarjetas
+tab.charts|Carta y sextante
+tab.test|Test
+tab.about|Acerca de
+common.reset|Restablecer
+common.cancel|Cancelar
+topic.sphere|La esfera
+topic.time|Tiempo
+topic.sextant|Sextante
+topic.corrections|Correcciones
+topic.charts|Cartas
+unit.metres|%@ m
+unit.nm|%@ M
+field.latitude|Latitud
+field.longitude|Longitud
+field.declination|Declinación
+field.lha|Horario local (LHA)
+field.gha|Horario en Greenwich (GHA)
+field.ho|Altura verdadera (Ho)
+theory.sphere|Esfera celeste
+theory.altitude|Correcciones de altura
+theory.lessons|Lecciones
+sphere.a11y|Esfera celeste. Altura %@, azimut %@.
+sphere.hint|Arrastra de lado para girar la esfera
+sphere.hc|Altura (Hc)
+sphere.zn|Azimut (Zn)
+sphere.triangle.title|El triángulo de posición
+sphere.triangle.body|El triángulo dorado une el polo (P), tu cenit (Z) y el astro (X). El arco rojo es la altura del astro sobre el horizonte. Al resolver el triángulo obtienes la altura y el azimut que esperas observar.
+sphere.below|El astro está bajo el horizonte y no podrías observarlo. Cambia el ángulo horario o la latitud para que aparezca.
+alt.inputs|Tu observación
+alt.body|Astro
+body.sunLower|Sol, limbo inferior
+body.sunUpper|Sol, limbo superior
+body.moonLower|Luna, limbo inferior
+body.moonUpper|Luna, limbo superior
+body.star|Estrella
+alt.hs|Altura del sextante (Hs)
+alt.ie|Error de índice
+alt.ie.on|%@′ a la izquierda (restar)
+alt.ie.off|%@′ a la derecha (sumar)
+alt.eye|Altura del ojo
+alt.sunsd|Semidiámetro (almanaque)
+alt.moonhp|Paralaje horizontal (almanaque)
+alt.working|Cálculo
+alt.name.hs|Altura del sextante
+alt.name.ha|Altura aparente
+alt.name.ho|Altura verdadera
+alt.row.ie|Corrección de índice
+alt.row.dip|Depresión
+alt.row.refraction|Refracción
+alt.row.sd|Semidiámetro
+alt.row.parallax|Paralaje
+alt.formulas|Fórmulas
+alt.note|Las alturas están en grados y h en metros. La refracción es para 10 °C y 1010 mb. Cuidado por debajo de 10°, donde la refracción cambia deprisa.
+cards.all|Todas
+cards.practice|Por repasar
+cards.mastered|Dominadas
+cards.needPractice|Por repasar
+cards.markMastered|Dominada
+cards.empty|No hay tarjetas aquí. Las que marques por repasar aparecerán en esta lista.
+cards.shuffle|Mezclar
+cards.reset|Restablecer tarjetas
+cards.reset.confirm|¿Borrar todas las marcas de las tarjetas?
+cards.tap|Toca para girar la tarjeta
+cards.previous|Tarjeta anterior
+cards.next|Tarjeta siguiente
+charts.sight|Observación
+charts.plot|Hoja de ploteo
+charts.reduce|Cálculo de la recta
+charts.skills|Usar la carta
+guide.step|Paso %1$lld de %2$lld
+guide.back|Atrás
+guide.next|Siguiente
+guide.restart|Empezar de nuevo
+guide.1.title|Prepara el sextante
+guide.1.body|Sujeta el sextante por el armazón, nunca por la alidada ni por el limbo. Comprueba que el espejo grande esté perpendicular y después el error de perpendicularidad del espejo chico. Pon la alidada a cero, mira el horizonte y lee el error de índice. Coloca los filtros antes de apuntar al Sol.
+guide.1.tip|Comprueba el error de índice cada vez. Puede cambiar con la temperatura o con un golpe pequeño.
+guide.2.title|Busca el astro y el horizonte
+guide.2.body|Pon la alidada cerca de cero y mira el astro a través de los filtros. Abre la alidada despacio mientras bajas el sextante, sin perder la imagen reflejada, hasta que aparezca el horizonte detrás.
+guide.2.tip|Nunca mires al Sol sin los dos juegos de filtros. Puede cegarte en un instante.
+guide.3.title|Bájalo y balancea
+guide.3.body|Gira el tambor hasta que el limbo inferior toque el horizonte. Inclina el sextante suavemente a un lado y a otro. El astro describe un arco y la vertical verdadera está en el punto más bajo. Ajusta hasta que sea tangente al horizonte ahí.
+guide.3.tip|Con mar de fondo, observa desde lo alto de la ola, donde ves el horizonte verdadero.
+guide.4.title|Anota la hora
+guide.4.body|En el momento del contacto di "¡Ya!" y anota la hora UTC: primero los segundos, luego los minutos y luego las horas. Después lee el sextante: grados en el limbo, minutos en el tambor.
+guide.4.tip|Toma cinco alturas en pocos minutos y compáralas. La que no encaja se ve enseguida.
+guide.5.title|Calcula la recta de altura
+guide.5.body|Corrige Hs a Ho. Toma GHA y declinación del almanaque para la hora exacta. Elige una situación de estima, calcula Hc y Zn y compara Ho con Hc. La diferencia de alturas ya se puede trazar.
+guide.5.tip|Si Ho es mayor que Hc, traza hacia el astro. Si es menor, en sentido opuesto.
+trainer.title|Practica la observación
+trainer.body|Ajusta el sextante hasta que el limbo inferior del Sol toque el horizonte y comprueba tu lectura.
+trainer.reading|Lectura del sextante
+trainer.check|Comprobar
+trainer.new|Otro Sol
+trainer.good|Buena observación. Estás a menos de %@′.
+trainer.high|El Sol se hunde en el mar. Tu lectura es %@′ demasiado alta.
+trainer.low|Hay un hueco sobre el horizonte. Tu lectura es %@′ demasiado baja.
+plot.title|Hoja de ploteo universal
+plot.scale|Radio del círculo
+plot.fix|Situación
+plot.nofix|Hacen falta dos rectas que se corten
+plot.lines|Rectas de altura
+plot.line|Observación %lld
+plot.show|Mostrar esta recta
+plot.azimuth|Azimut (Zn)
+plot.intercept|Diferencia de alturas
+plot.toward|%@ M hacia
+plot.away|%@ M opuesta
+plot.ap|Situación de estima
+plot.note|Aquí todas las rectas comparten la misma situación de estima. La situación es el mejor punto entre ellas y supone que el barco no se movió entre observaciones.
+reduce.inputs|Datos de la observación
+reduce.aplat|Latitud de estima
+reduce.aplon|Longitud de estima
+reduce.result|Resultado
+reduce.large|La diferencia supera 30 M. Revisa los datos o elige una situación de estima más cercana antes de trazarla.
+reduce.send|Trazar como observación %lld
+reduce.note|Suma la longitud este y resta la oeste. Si el resultado supera 360°, resta 360°.
+quiz.title|Test de práctica
+quiz.intro|Diez preguntas al azar, con una explicación después de cada respuesta. Intenta llegar al 70% o más.
+quiz.start|Empezar el test
+quiz.best|Mejor resultado
+quiz.attempts|Tests hechos
+quiz.reset.confirm|¿Borrar los resultados de los tests?
+quiz.disclaimer|Las preguntas siguen el estilo de la teoría de Yachtmaster Ocean. AstraNav es independiente y no está afiliada a la RYA ni cuenta con su respaldo.
+quiz.progress|Pregunta %1$lld de %2$lld
+quiz.right|Correcto
+quiz.wrong|No exactamente
+quiz.next|Siguiente pregunta
+quiz.finish|Ver el resultado
+quiz.passed|Muy bien. Sería un aprobado claro.
+quiz.keepgoing|Un buen comienzo. Lee las respuestas de abajo e inténtalo otra vez.
+quiz.again|Hacer otro test
+quiz.done|Terminar
+quiz.review|Tus respuestas
+about.version|Versión %@
+about.safety.title|Una ayuda para aprender
+about.safety.body|AstraNav es para estudiar. No la uses como único medio de navegación. En la mar usa un almanaque vigente, cartas oficiales y tu propio criterio.
+about.privacy.title|Privada por diseño
+about.privacy.body|AstraNav no recopila datos. No tiene cuentas, anuncios ni rastreo y funciona sin conexión. Las marcas de las tarjetas y los resultados se quedan en este dispositivo.
+about.licence.title|Software libre
+about.licence.body|AstraNav se publica con la GNU General Public License, versión 3 o posterior. Puedes usarla, estudiarla, compartirla y modificarla. Se ofrece sin garantía.
+about.licence.read|Leer la licencia
+about.language.title|Idioma
+about.language.body|AstraNav sigue el idioma del dispositivo. Puedes elegir otro idioma para la app en Ajustes.
+about.language.open|Abrir Ajustes
+card.celestialSphere|Esfera celeste|Esfera imaginaria de cualquier tamaño, con centro en la Tierra, sobre la que parecen estar las estrellas y los planetas.
+card.zenith|Cenit|El punto de la esfera celeste justo encima de ti.
+card.gp|Polo de iluminación (GP)|El punto de la Tierra justo debajo de un astro en un momento dado.
+card.declination|Declinación|El ángulo de un astro al norte o al sur del ecuador celeste. Es igual a la latitud de su GP.
+card.celestialEquator|Ecuador celeste|El plano del ecuador terrestre prolongado hasta la esfera celeste.
+card.ecliptic|Eclíptica|El camino anual del Sol entre las estrellas, inclinado unos 23,4° respecto al ecuador celeste.
+card.aries|Punto de Aries|Donde el Sol cruza el ecuador celeste hacia el norte en marzo. Desde aquí se miden los ángulos horarios de las estrellas.
+card.sha|Ángulo sidéreo (SHA)|El ángulo de una estrella al oeste de Aries. GHA de la estrella = GHA de Aries + SHA.
+card.polaris|Polar|La Estrella Polar, a menos de 1° del polo norte celeste. Su altura corregida da tu latitud.
+card.gha|Horario en Greenwich (GHA)|El ángulo de un astro al oeste del meridiano de Greenwich, de 0° a 360°.
+card.lha|Horario local (LHA)|El ángulo de un astro al oeste de tu meridiano. LHA = GHA + longitud este, o − longitud oeste.
+card.utc|UTC|La hora que se usa para las observaciones. En el almanaque se entra con UT, que difiere de UTC en 0,9 s como máximo.
+card.equationOfTime|Ecuación del tiempo|La diferencia entre la hora de un reloj de sol y la hora media. Llega a unos 16 minutos a principios de noviembre.
+card.meridianPassage|Paso por el meridiano|El momento en que un astro cruza tu meridiano. El Sol está entonces en su punto más alto, al mediodía local.
+card.chronometer|Cronómetro|Un reloj preciso puesto en UTC. Lo importante es conocer su error y su marcha diaria constante.
+card.indexMirror|Espejo grande|El espejo de la alidada móvil. Refleja el astro hacia el espejo chico.
+card.horizonMirror|Espejo chico|El espejo fijo, a menudo mitad transparente y mitad plateado, que muestra juntos el horizonte y el astro.
+card.indexError|Error de índice|La lectura cuando el horizonte y su reflejo coinciden. A la izquierda del cero se resta y a la derecha se suma.
+card.perpendicularity|Perpendicularidad|El espejo grande debe formar ángulo recto con el plano del sextante. Se comprueba comparando el limbo con su reflejo.
+card.sideError|Error lateral|El espejo chico no forma ángulo recto con el plano, así que a cero una estrella y su reflejo se ven uno al lado del otro.
+card.rocking|Balanceo del sextante|Inclinar el sextante a un lado y a otro para hallar el punto más bajo del arco, donde la altura es realmente vertical.
+card.shades|Filtros|Vidrios oscuros que protegen los ojos del Sol y reducen el reflejo del horizonte.
+card.hs|Hs|Altura del sextante: el ángulo leído en el instrumento, antes de cualquier corrección.
+card.ha|Ha|Altura aparente: Hs corregida por error de índice y depresión.
+card.ho|Ho|Altura verdadera: Ha corregida por refracción, semidiámetro y paralaje.
+card.dip|Depresión del horizonte|El horizonte de la mar queda por debajo de la horizontal porque tu ojo está sobre el agua. Siempre se resta.
+card.refraction|Refracción|El aire curva la luz y hace que los astros parezcan más altos. Siempre se resta.
+card.semiDiameter|Semidiámetro|La mitad del ancho del Sol o de la Luna, unos 16′. Se suma con el limbo inferior y se resta con el superior.
+card.parallax|Paralaje|La diferencia entre la altura vista desde la superficie y desde el centro de la Tierra. Es grande en la Luna, hasta 1° aproximadamente.
+card.assumedPosition|Situación de estima|Una posición cercana a la estimada, elegida para facilitar el cálculo. Desde ella se mide la diferencia de alturas.
+card.hc|Hc|Altura calculada: la que tendría el astro si estuvieras exactamente en la situación de estima.
+card.intercept|Diferencia de alturas|La diferencia entre Ho y Hc en millas náuticas. Ho mayor: hacia el astro. Ho menor: en sentido opuesto.
+card.azimuth|Azimut (Zn)|La demora verdadera del GP del astro desde tu posición, de 000° a 360°.
+card.lop|Recta de altura (LOP)|Una línea sobre la que estás en algún punto. Se traza en ángulo recto con el azimut.
+card.runningFix|Situación por traslado|Situación con dos observaciones en momentos distintos, trasladando la primera recta según el rumbo y la distancia navegados.
+card.plottingSheet|Hoja de ploteo universal|Una carta en blanco para cualquier latitud. Dibujas los meridianos adecuados y trazas en ella tus observaciones.
+card.nauticalMile|Milla náutica|1852 m, casi exactamente un minuto de latitud. Por eso las diferencias de altura en minutos se convierten en millas.
+quiz.1|¿A qué coordenada de su polo de iluminación equivale la declinación de un astro?|Latitud|Longitud|Altura|Azimut|La declinación se mide al norte o al sur del ecuador celeste, igual que la latitud respecto al ecuador.
+quiz.2|La altura verdadera del Sol es 60°. ¿A qué distancia estás de su polo de iluminación?|1800 M|3600 M|600 M|60 M|La distancia cenital es 90° − 60° = 30°. Cada grado son 60 M, así que son 1800 M.
+quiz.3|En el hemisferio norte, ¿a qué es casi igual la altura corregida de la Polar?|A tu latitud|A tu longitud|A la declinación del Sol|A tu distancia cenital|La altura del polo celeste es igual a tu latitud. La Polar está a menos de 1°, así que basta una pequeña corrección.
+quiz.4|¿Cómo se halla el GHA de una estrella?|GHA de Aries + SHA de la estrella|GHA del Sol + declinación|SHA de la estrella − longitud|GHA de Aries − declinación|El almanaque da el GHA de Aries y el SHA de cada estrella. Súmalos y resta 360° si el total es mayor.
+quiz.5|¿Cuánto cambia el GHA del Sol en 4 minutos de tiempo?|1°|4°|15°|15′|La Tierra gira 15° por hora, es decir, 1° cada 4 minutos.
+quiz.6|Tu reloj tiene un error de 4 segundos. ¿Cuál es el mayor error que causa en longitud?|1′|4′|15′|1°|El GHA cambia 1′ cada 4 segundos, así que la longitud puede fallar hasta 1′.
+quiz.7|El GHA es 050° y tu longitud es 20° W. ¿Cuál es el LHA?|030°|070°|310°|020°|La longitud oeste se resta: 50° − 20° = 30°.
+quiz.8|¿Cuál es el LHA del Sol al mediodía local?|0°|90°|180°|270°|En el paso por el meridiano el Sol está en tu propio meridiano, así que el horario local es cero.
+quiz.9|¿Con qué hora se entra en el almanaque náutico?|Tiempo universal (UT)|Hora local del barco|Hora oficial del puerto más cercano|Hora del huso|El almanaque está tabulado en UT. En la práctica basta la UTC de una señal de radio o GPS.
+quiz.10|El error de índice es 2,0′ a la izquierda del cero. ¿Qué haces con la lectura?|Restar 2,0′|Sumar 2,0′|Restar 4,0′|Nada|A la izquierda del cero se resta y a la derecha se suma.
+quiz.11|¿Qué ajuste del sextante se comprueba primero?|Perpendicularidad del espejo grande|Error de índice|Error lateral|Depresión|Primero el espejo grande, después el error lateral y después el error de índice. Cada uno depende del anterior.
+quiz.12|¿Por qué se balancea el sextante al observar?|Para medir el ángulo en la vertical|Para quitar el error de índice|Para reducir la refracción|Para hallar el azimut|El astro describe un arco. En el punto más bajo el sextante está vertical y la altura es correcta.
+quiz.13|¿Qué debes hacer antes de apuntar el sextante al Sol?|Poner los filtros de los dos espejos|Poner la alidada a 90°|Quitar el anteojo|Abrir todos los filtros|La luz del Sol sin filtrar puede dañar los ojos para siempre en un instante.
+quiz.14|¿Cómo se aplica la corrección por depresión?|Siempre se resta|Siempre se suma|Se suma con el limbo inferior|Solo se usa con la Luna|Desde encima del agua miras hacia abajo al horizonte, así que el ángulo medido siempre es demasiado grande.
+quiz.15|Tu ojo está a 4 m. ¿Cuánto vale la depresión con 1,76′ × √h?|3,5′|7,0′|1,8′|4,4′|√4 = 2 y 2 × 1,76′ = 3,5′.
+quiz.16|¿Cuándo es mayor la refracción?|Con el astro cerca del horizonte|Con el astro en el cenit|Al mediodía local|Con el astro justo al este|La luz de los astros bajos atraviesa mucho más aire. La refracción es de unos 34′ en el horizonte y cero en el cenit.
+quiz.17|¿Para qué astro es grande la corrección por paralaje?|La Luna|La Polar|El Sol|Cualquier estrella|La Luna está cerca. Su paralaje horizontal es de 1° aproximadamente y la del Sol, de solo 0,15′.
+quiz.18|Observas el limbo inferior del Sol. ¿Cómo aplicas el semidiámetro?|Se suma|Se resta|Se ignora|Se resta el doble|Has medido hasta el borde inferior, así que sumas la mitad del ancho para llegar al centro.
+quiz.19|Ho es 45° 20′ y Hc es 45° 12′. ¿Cuál es la diferencia de alturas?|8 M hacia|8 M opuesta|32 M hacia|0,8 M opuesta|La diferencia es 8′, es decir, 8 M. Ho es mayor, así que estás más cerca del astro: hacia.
+quiz.20|¿Cómo se traza la recta de altura desde el punto determinante?|En ángulo recto con el azimut|A lo largo del azimut|Paralela al meridiano|Paralela al ecuador|Es un pequeño tramo de un círculo enorme alrededor del GP, así que es perpendicular a su dirección.
+quiz.21|En una carta mercatoriana, ¿dónde se miden las distancias?|En la escala de latitudes, a la altura de tu posición|En la escala de longitudes|En cualquier parte de la escala de latitudes|En la rosa de los vientos|Un minuto de latitud es una milla náutica. La escala crece hacia los polos, así que usa la parte a tu altura.
+quiz.22|¿Qué te da una sola recta de altura del Sol?|Una línea en la que estás, pero no el punto|Tu posición exacta|Solo tu latitud|Solo tu longitud|Necesitas una segunda recta, de otro astro o del mismo más tarde, para obtener una situación.
+quiz.23|¿Qué ángulo entre dos rectas da la mejor situación?|90°|10°|30°|180°|Las rectas que se cortan en ángulo recto reducen al mínimo el efecto de los errores pequeños.
+quiz.24|Al mediodía local el Sol está al sur. Ho es 60° y la declinación es 10° N. ¿Cuál es tu latitud?|40° N|20° N|50° N|70° N|La distancia cenital es 90° − 60° = 30°. Con el Sol al sur y declinación norte, latitud = 30° + 10° = 40° N.
+lesson.sphere|El cielo como esfera|Coordenadas de la Tierra y del cielo|Imagina todas las estrellas fijas en el interior de una esfera enorme con la Tierra en el centro. El ecuador y los polos de la Tierra, prolongados, son el ecuador y los polos celestes.|Cada astro tiene un polo de iluminación (GP), el punto de la Tierra justo debajo de él. Su latitud es la declinación del astro. Su longitud la da el horario en Greenwich, medido hacia el oeste hasta 360°.|El sextante mide la altura de un astro sobre el horizonte. Réstala de 90° y tienes la distancia cenital, que es tu distancia al GP a razón de 60 millas náuticas por grado. Estás en un círculo alrededor del GP.
+lesson.time|Tiempo y ángulo horario|Por qué cuenta cada segundo|La Tierra gira 360° en un día, 15° en una hora y 1′ en 4 segundos. El GP de una estrella o del Sol corre hacia el oeste hasta a 900 nudos, así que necesitas la hora al segundo.|El almanaque da GHA y declinación para cada hora de UT, con incrementos para minutos y segundos. Para las estrellas, toma el GHA de Aries y suma el SHA de la estrella.|El horario local dice cuánto está el astro al oeste de ti. Suma tu longitud al GHA si estás al este de Greenwich y réstala si estás al oeste.
+lesson.altitude|De Hs a Ho|Corregir la altura del sextante|La lectura del sextante es Hs. Primero quita el error de índice y luego resta la depresión por la altura de tu ojo sobre la mar. El resultado es la altura aparente, Ha.|Después resta la refracción, porque el aire hace que todo astro parezca demasiado alto. Para el Sol y la Luna, suma el semidiámetro con el limbo inferior o réstalo con el superior. Suma la paralaje, importante sobre todo en la Luna.|El resultado es la altura verdadera, Ho. Las tablas del almanaque unen estos pasos, pero conocerlos uno a uno ayuda a detectar errores. Prueba los números en Correcciones de altura.
+lesson.intercept|El método de Saint-Hilaire|De la altura a la recta|Marcq Saint-Hilaire publicó este método en 1875. Parte de una posición cercana a donde crees estar. Calcula la altura Hc y el azimut Zn que tendría el astro desde allí.|Compara la altura verdadera con la calculada. Cada minuto de diferencia es una milla náutica. Si Ho es mayor, estás más cerca del GP, así que avanza hacia el astro. Si es menor, en sentido opuesto.|Marca esa distancia sobre el azimut desde la situación de estima y traza una línea en ángulo recto. Estás en algún punto de esa línea. Dos o más rectas de astros distintos dan la situación.
+lesson.noon|Latitud al mediodía|La observación más sencilla del día|Al mediodía local el Sol está en tu meridiano, justo al norte o al sur, y en su punto más alto. Empieza unos minutos antes y síguelo hasta que deje de subir. Para la latitud, la hora exacta no es crítica.|Corrige la altura máxima a Ho y réstala de 90° para obtener la distancia cenital. Si la latitud y la declinación tienen el mismo signo y estás más cerca del polo que el Sol, súmalas.|Si tienen signos contrarios, resta la declinación de la distancia cenital. Si tienen el mismo signo pero el Sol pasa entre tú y el polo, resta la distancia cenital de la declinación.
+lesson.longitude|Longitud por la hora|Encontrar tu meridiano|Cuando el Sol cruza tu meridiano, su GHA es igual a tu longitud oeste. Si sabes el UT exacto de ese momento, el almanaque te da la longitud.|Al mediodía el Sol parece quieto y es difícil ver el momento exacto. Toma una altura un rato antes, anota la hora y espera a que el Sol baje a la misma altura. El mediodía está casi en el punto medio de las dos horas.|El método necesita un reloj preciso y una pequeña corrección si el barco va rápido hacia el norte o el sur. Un error de 4 segundos mueve el resultado 1′ de longitud.
+lesson.polaris|Latitud por la Polar|Una observación para el crepúsculo del norte|La Polar está a menos de 1° del polo norte celeste y la altura del polo es igual a tu latitud. En el crepúsculo, cuando se ven la estrella y el horizonte, una sola observación da la latitud.|Corrige Hs a Ho como con cualquier estrella. Luego usa las tablas de la Polar: latitud = Ho − 1° + a0 + a1 + a2. Los tres valores pequeños dependen del LHA de Aries, de tu latitud y del mes.|La Polar no es muy brillante. Pon en el sextante tu latitud aproximada, mira al norte y busca justo sobre el horizonte. En el hemisferio sur ninguna estrella brillante marca el polo, así que usa otras.
+skill.distance|Medir la distancia|Abre el compás entre dos puntos y llévalo a la escala de latitudes del lateral de la carta, a la altura de tu posición. Un minuto de latitud es una milla náutica. Nunca uses la escala de longitudes de arriba o de abajo.
+skill.rose|Usar la rosa|El anillo exterior indica direcciones verdaderas y los azimutes siempre son verdaderos. Alinea las paralelas o el transportador con la rosa y llévalo a la situación de estima. La declinación magnética y el desvío solo se aplican con un compás magnético.
+skill.sheet|Preparar la hoja de ploteo|Escribe tu latitud en el paralelo central. Desde el centro, mide tu latitud como un ángulo hacia arriba desde la horizontal sobre el círculo. Traza el meridiano siguiente por el punto donde ese ángulo corta el círculo. La separación ya es correcta para tu latitud.
+skill.plot|Trazar una recta de altura|Marca la situación de estima y traza el azimut. Mide sobre él la diferencia de alturas, hacia el astro o en sentido opuesto. En ese punto traza una línea en ángulo recto y anota el astro y la hora.
+skill.transfer|Trasladar una recta|Para combinar una observación de la mañana y otra del mediodía, mueve la primera recta según tu rumbo y la distancia navegada, siempre paralela. Márcala con flechas dobles. Donde corta a la segunda está tu situación.

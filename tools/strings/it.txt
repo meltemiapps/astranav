@@ -1,0 +1,220 @@
+app.tagline|Navigazione astronomica
+tab.theory|Teoria
+tab.cards|Schede
+tab.charts|Carte e sestante
+tab.test|Test
+tab.about|Info
+common.reset|Azzera
+common.cancel|Annulla
+topic.sphere|La sfera
+topic.time|Tempo
+topic.sextant|Sestante
+topic.corrections|Correzioni
+topic.charts|Carte
+unit.metres|%@ m
+unit.nm|%@ NM
+field.latitude|Latitudine
+field.longitude|Longitudine
+field.declination|Declinazione
+field.lha|Angolo orario locale (LHA)
+field.gha|Angolo orario a Greenwich (GHA)
+field.ho|Altezza osservata (Ho)
+theory.sphere|Sfera celeste
+theory.altitude|Correzioni di altezza
+theory.lessons|Lezioni
+sphere.a11y|Sfera celeste. Altezza %@, azimut %@.
+sphere.hint|Trascina di lato per ruotare la sfera
+sphere.hc|Altezza (Hc)
+sphere.zn|Azimut (Zn)
+sphere.triangle.title|Il triangolo di posizione
+sphere.triangle.body|Il triangolo dorato unisce il polo (P), il tuo zenit (Z) e l'astro (X). L'arco rosso è l'altezza dell'astro sull'orizzonte. Risolvendo il triangolo trovi l'altezza e l'azimut che ti aspetti di osservare.
+sphere.below|L'astro è sotto l'orizzonte, quindi non puoi osservarlo. Cambia l'angolo orario o la latitudine per farlo sorgere.
+alt.inputs|La tua osservazione
+alt.body|Astro
+body.sunLower|Sole, lembo inferiore
+body.sunUpper|Sole, lembo superiore
+body.moonLower|Luna, lembo inferiore
+body.moonUpper|Luna, lembo superiore
+body.star|Stella
+alt.hs|Altezza al sestante (Hs)
+alt.ie|Errore d'indice
+alt.ie.on|%@′ sul lembo (da sottrarre)
+alt.ie.off|%@′ fuori lembo (da sommare)
+alt.eye|Altezza dell'occhio
+alt.sunsd|Semidiametro (almanacco)
+alt.moonhp|Parallasse orizzontale (almanacco)
+alt.working|Calcolo
+alt.name.hs|Altezza al sestante
+alt.name.ha|Altezza apparente
+alt.name.ho|Altezza osservata
+alt.row.ie|Correzione d'indice
+alt.row.dip|Depressione
+alt.row.refraction|Rifrazione
+alt.row.sd|Semidiametro
+alt.row.parallax|Parallasse
+alt.formulas|Formule
+alt.note|Le altezze sono in gradi e h è in metri. La rifrazione vale per 10 °C e 1010 mb. Attenzione sotto i 10°, dove la rifrazione cambia in fretta.
+cards.all|Tutte
+cards.practice|Da ripassare
+cards.mastered|Imparate
+cards.needPractice|Da ripassare
+cards.markMastered|Imparata
+cards.empty|Nessuna scheda qui. Quelle che segni da ripassare compariranno in questo elenco.
+cards.shuffle|Mescola
+cards.reset|Azzera schede
+cards.reset.confirm|Cancellare tutti i segni sulle schede?
+cards.tap|Tocca per girare la scheda
+cards.previous|Scheda precedente
+cards.next|Scheda successiva
+charts.sight|Osservazione
+charts.plot|Foglio di tracciamento
+charts.reduce|Calcolo della retta
+charts.skills|Usare la carta
+guide.step|Passo %1$lld di %2$lld
+guide.back|Indietro
+guide.next|Avanti
+guide.restart|Ricomincia
+guide.1.title|Prepara il sestante
+guide.1.body|Tieni il sestante per il telaio, mai per l'alidada o per il lembo. Controlla che lo specchio mobile sia perpendicolare, poi l'errore laterale. Porta l'alidada a zero, guarda l'orizzonte e leggi l'errore d'indice. Inserisci i filtri prima di puntare il Sole.
+guide.1.tip|Controlla l'errore d'indice ogni volta. Può cambiare con la temperatura o con un piccolo urto.
+guide.2.title|Trova l'astro e l'orizzonte
+guide.2.body|Metti l'alidada vicino a zero e guarda l'astro attraverso i filtri. Apri lentamente l'alidada mentre abbassi il sestante, tenendo l'immagine riflessa nel campo finché dietro compare l'orizzonte.
+guide.2.tip|Non guardare mai il Sole senza entrambe le serie di filtri. Può accecarti in un istante.
+guide.3.title|Portalo giù e fai oscillare
+guide.3.body|Gira il micrometro finché il lembo inferiore sfiora l'orizzonte. Inclina piano il sestante da un lato e dall'altro. L'astro descrive un arco e la vera verticale è nel punto più basso. Regola finché lì tocca appena l'orizzonte.
+guide.3.tip|Con il mare mosso osserva dalla cresta dell'onda, da dove vedi il vero orizzonte.
+guide.4.title|Segna l'ora
+guide.4.body|Nel momento del contatto grida "Ora!" e annota l'ora UTC: prima i secondi, poi i minuti, poi le ore. Quindi leggi il sestante: gradi sul lembo, primi sul tamburo.
+guide.4.tip|Fai cinque osservazioni in pochi minuti e confrontale. Quella sbagliata si nota subito.
+guide.5.title|Calcola la retta d'altezza
+guide.5.body|Correggi Hs in Ho. Prendi GHA e declinazione dall'almanacco per l'ora esatta. Scegli un punto ausiliario, calcola Hc e Zn e confronta Ho con Hc. La differenza è l'intercetta, pronta da tracciare.
+guide.5.tip|Se Ho è maggiore di Hc, traccia verso l'astro. Se è minore, dalla parte opposta.
+trainer.title|Prova l'osservazione
+trainer.body|Regola il sestante finché il lembo inferiore del Sole sfiora l'orizzonte, poi verifica la lettura.
+trainer.reading|Lettura del sestante
+trainer.check|Verifica
+trainer.new|Nuovo Sole
+trainer.good|Buona osservazione. Sei entro %@′.
+trainer.high|Il Sole affonda nel mare. La lettura è troppo alta di %@′.
+trainer.low|C'è spazio sopra l'orizzonte. La lettura è troppo bassa di %@′.
+plot.title|Foglio di tracciamento universale
+plot.scale|Raggio del cerchio
+plot.fix|Punto nave
+plot.nofix|Servono due rette che si incrociano
+plot.lines|Rette di posizione
+plot.line|Osservazione %lld
+plot.show|Mostra questa retta
+plot.azimuth|Azimut (Zn)
+plot.intercept|Intercetta
+plot.toward|%@ NM verso
+plot.away|%@ NM opposta
+plot.ap|Punto ausiliario
+plot.note|Qui tutte le rette hanno lo stesso punto ausiliario. Il punto nave è il migliore tra le rette e presume che la barca sia rimasta ferma tra le osservazioni.
+reduce.inputs|Dati dell'osservazione
+reduce.aplat|Latitudine ausiliaria
+reduce.aplon|Longitudine ausiliaria
+reduce.result|Risultato
+reduce.large|L'intercetta supera 30 NM. Controlla i dati o scegli un punto ausiliario più vicino prima di tracciarla.
+reduce.send|Traccia come osservazione %lld
+reduce.note|Somma la longitudine est e sottrai quella ovest. Se il risultato supera 360°, sottrai 360°.
+quiz.title|Test di pratica
+quiz.intro|Dieci domande a caso, con una spiegazione dopo ogni risposta. Punta ad almeno il 70%.
+quiz.start|Inizia il test
+quiz.best|Miglior risultato
+quiz.attempts|Test svolti
+quiz.reset.confirm|Cancellare i risultati dei test?
+quiz.disclaimer|Le domande seguono lo stile della teoria Yachtmaster Ocean. AstraNav è indipendente e non è affiliata alla RYA né approvata da essa.
+quiz.progress|Domanda %1$lld di %2$lld
+quiz.right|Esatto
+quiz.wrong|Non proprio
+quiz.next|Prossima domanda
+quiz.finish|Vedi il risultato
+quiz.passed|Ottimo lavoro. Sarebbe una promozione piena.
+quiz.keepgoing|Un buon inizio. Leggi le risposte qui sotto e riprova.
+quiz.again|Fai un altro test
+quiz.done|Fine
+quiz.review|Le tue risposte
+about.version|Versione %@
+about.safety.title|Un aiuto per imparare
+about.safety.body|AstraNav serve per studiare. Non usarla come unico mezzo di navigazione. In mare usa un almanacco valido, carte ufficiali e il tuo giudizio.
+about.privacy.title|Privata per scelta
+about.privacy.body|AstraNav non raccoglie dati. Non ha account, pubblicità o tracciamento e funziona del tutto offline. I segni sulle schede e i risultati restano su questo dispositivo.
+about.licence.title|Software libero
+about.licence.body|AstraNav è distribuita con la GNU General Public License, versione 3 o successiva. Puoi usarla, studiarla, condividerla e modificarla. È fornita senza garanzia.
+about.licence.read|Leggi la licenza
+about.language.title|Lingua
+about.language.body|AstraNav segue la lingua del dispositivo. Puoi scegliere un'altra lingua per l'app in Impostazioni.
+about.language.open|Apri Impostazioni
+card.celestialSphere|Sfera celeste|Una sfera immaginaria di raggio qualsiasi, con la Terra al centro, sulla quale sembrano trovarsi stelle e pianeti.
+card.zenith|Zenit|Il punto della sfera celeste esattamente sopra di te.
+card.gp|Punto subastrale (GP)|Il punto della Terra esattamente sotto un astro in un dato istante.
+card.declination|Declinazione|L'angolo di un astro a nord o a sud dell'equatore celeste. È uguale alla latitudine del suo GP.
+card.celestialEquator|Equatore celeste|Il piano dell'equatore terrestre prolungato fino alla sfera celeste.
+card.ecliptic|Eclittica|Il percorso annuale del Sole tra le stelle, inclinato di circa 23,4° sull'equatore celeste.
+card.aries|Punto d'Ariete|Dove il Sole attraversa l'equatore celeste verso nord a marzo. Da qui si misurano gli angoli orari delle stelle.
+card.sha|Angolo siderale (SHA)|L'angolo di una stella a ovest di Ariete. GHA della stella = GHA di Ariete + SHA.
+card.polaris|Polare|La Stella Polare, a meno di 1° dal polo nord celeste. La sua altezza corretta dà la tua latitudine.
+card.gha|Angolo orario a Greenwich (GHA)|L'angolo di un astro a ovest del meridiano di Greenwich, da 0° a 360°.
+card.lha|Angolo orario locale (LHA)|L'angolo di un astro a ovest del tuo meridiano. LHA = GHA + longitudine est, oppure − longitudine ovest.
+card.utc|UTC|La scala di tempo usata per le osservazioni. Nell'almanacco si entra con UT, che differisce da UTC di 0,9 s al massimo.
+card.equationOfTime|Equazione del tempo|La differenza tra l'ora della meridiana e l'ora media degli orologi. Arriva a circa 16 minuti all'inizio di novembre.
+card.meridianPassage|Passaggio al meridiano|L'istante in cui un astro attraversa il tuo meridiano. Il Sole è allora nel punto più alto, al mezzogiorno locale.
+card.chronometer|Cronometro|Un orologio preciso tenuto su UTC. Conta conoscerne l'errore e la deriva giornaliera costante.
+card.indexMirror|Specchio mobile|Lo specchio sull'alidada. Riflette l'astro verso lo specchio fisso.
+card.horizonMirror|Specchio fisso|Lo specchio, spesso metà trasparente e metà argentato, che mostra insieme l'orizzonte e l'astro.
+card.indexError|Errore d'indice|La lettura quando l'orizzonte e la sua immagine coincidono. Se è sul lembo si sottrae, se è fuori lembo si somma.
+card.perpendicularity|Perpendicolarità|Lo specchio mobile deve essere ad angolo retto con il telaio. Si controlla confrontando il lembo con la sua immagine riflessa.
+card.sideError|Errore laterale|Lo specchio fisso non è ad angolo retto con il telaio, così a zero una stella e la sua immagine appaiono affiancate.
+card.rocking|Oscillazione del sestante|Inclinare il sestante da un lato all'altro per trovare il punto più basso dell'arco, dove l'altezza è davvero verticale.
+card.shades|Filtri|Vetri scuri che proteggono gli occhi dal Sole e riducono il riverbero dell'orizzonte.
+card.hs|Hs|Altezza al sestante: l'angolo letto sullo strumento, prima di ogni correzione.
+card.ha|Ha|Altezza apparente: Hs corretta per errore d'indice e depressione.
+card.ho|Ho|Altezza osservata: Ha corretta per rifrazione, semidiametro e parallasse. È l'altezza vera.
+card.dip|Depressione dell'orizzonte|L'orizzonte marino è più basso dell'orizzontale perché l'occhio è sopra l'acqua. Si sottrae sempre.
+card.refraction|Rifrazione|L'aria piega la luce e fa apparire gli astri più alti. Si sottrae sempre.
+card.semiDiameter|Semidiametro|Metà della larghezza del Sole o della Luna, circa 16′. Si somma per il lembo inferiore e si sottrae per quello superiore.
+card.parallax|Parallasse|La differenza tra l'altezza vista dalla superficie e quella dal centro della Terra. È grande per la Luna, fino a circa 1°.
+card.assumedPosition|Punto ausiliario|Una posizione vicina alla stimata, scelta per semplificare il calcolo. Da lì si misura l'intercetta.
+card.hc|Hc|Altezza calcolata: quella che l'astro avrebbe se tu fossi esattamente nel punto ausiliario.
+card.intercept|Intercetta|La differenza tra Ho e Hc in miglia nautiche. Ho maggiore: verso l'astro. Ho minore: dalla parte opposta.
+card.azimuth|Azimut (Zn)|Il rilevamento vero del GP dell'astro dalla tua posizione, da 000° a 360°.
+card.lop|Retta di posizione (LOP)|Una linea su cui ti trovi da qualche parte. Si traccia ad angolo retto con l'azimut.
+card.runningFix|Punto con trasporto|Un punto da due osservazioni in momenti diversi, con la prima retta spostata secondo la rotta e la distanza percorsa.
+card.plottingSheet|Foglio di tracciamento universale|Una carta bianca per qualsiasi latitudine. Disegni i meridiani adatti e poi tracci le osservazioni.
+card.nauticalMile|Miglio nautico|1852 m, quasi esattamente un primo di latitudine. Per questo le differenze di altezza in primi diventano miglia.
+quiz.1|A quale coordinata del suo punto subastrale corrisponde la declinazione di un astro?|Latitudine|Longitudine|Altezza|Azimut|La declinazione si misura a nord o a sud dell'equatore celeste, come la latitudine rispetto all'equatore.
+quiz.2|L'altezza vera del Sole è 60°. Quanto disti dal suo punto subastrale?|1800 NM|3600 NM|600 NM|60 NM|La distanza zenitale è 90° − 60° = 30°. Ogni grado vale 60 NM, quindi 1800 NM.
+quiz.3|Nell'emisfero nord, a cosa è quasi uguale l'altezza corretta della Polare?|Alla tua latitudine|Alla tua longitudine|Alla declinazione del Sole|Alla tua distanza zenitale|L'altezza del polo celeste è uguale alla latitudine. La Polare è a meno di 1°, quindi basta una piccola correzione.
+quiz.4|Come si trova il GHA di una stella?|GHA di Ariete + SHA della stella|GHA del Sole + declinazione|SHA della stella − longitudine|GHA di Ariete − declinazione|L'almanacco dà il GHA di Ariete e lo SHA di ogni stella. Sommali e togli 360° se il totale li supera.
+quiz.5|Quanto cambia il GHA del Sole in 4 minuti di tempo?|1°|4°|15°|15′|La Terra ruota di 15° all'ora, cioè 1° ogni 4 minuti.
+quiz.6|Il tuo orologio sbaglia di 4 secondi. Qual è il massimo errore in longitudine?|1′|4′|15′|1°|Il GHA cambia di 1′ ogni 4 secondi, quindi la longitudine sbaglia al massimo di 1′.
+quiz.7|Il GHA è 050° e la tua longitudine è 20° W. Qual è l'LHA?|030°|070°|310°|020°|La longitudine ovest si sottrae: 50° − 20° = 30°.
+quiz.8|Qual è l'LHA del Sole al mezzogiorno locale?|0°|90°|180°|270°|Al passaggio in meridiano il Sole è sul tuo meridiano, quindi l'angolo orario locale è zero.
+quiz.9|Con quale tempo si entra nell'almanacco nautico?|Tempo universale (UT)|Ora locale di bordo|Ora legale del porto più vicino|Ora del fuso|L'almanacco è tabulato in UT. In pratica basta l'UTC di un segnale radio o GPS.
+quiz.10|L'errore d'indice è 2,0′ sul lembo. Cosa fai con la lettura?|Sottraggo 2,0′|Sommo 2,0′|Sottraggo 4,0′|Niente|Se è sul lembo si sottrae, se è fuori lembo si somma.
+quiz.11|Quale regolazione del sestante controlli per prima?|Perpendicolarità dello specchio mobile|Errore d'indice|Errore laterale|Depressione|Prima lo specchio mobile, poi l'errore laterale, poi l'errore d'indice. Ogni controllo dipende dal precedente.
+quiz.12|Perché si fa oscillare il sestante?|Per misurare l'angolo in verticale|Per togliere l'errore d'indice|Per ridurre la rifrazione|Per trovare l'azimut|L'astro descrive un arco. Nel punto più basso il sestante è dritto e l'altezza è giusta.
+quiz.13|Cosa devi fare prima di puntare il sestante verso il Sole?|Mettere i filtri a entrambi gli specchi|Portare l'alidada a 90°|Togliere il cannocchiale|Aprire tutti i filtri|La luce del Sole senza filtri può danneggiare gli occhi per sempre in un istante.
+quiz.14|Come si applica la correzione di depressione?|Si sottrae sempre|Si somma sempre|Si somma per il lembo inferiore|Solo per la Luna|Da sopra l'acqua guardi in basso verso l'orizzonte, quindi l'angolo misurato è sempre troppo grande.
+quiz.15|L'occhio è a 4 m. Quanto vale la depressione con 1,76′ × √h?|3,5′|7,0′|1,8′|4,4′|√4 = 2 e 2 × 1,76′ = 3,5′.
+quiz.16|Quando è massima la rifrazione?|Quando l'astro è vicino all'orizzonte|Quando l'astro è allo zenit|Al mezzogiorno locale|Quando l'astro è esattamente a est|La luce degli astri bassi attraversa molta più aria. La rifrazione è circa 34′ all'orizzonte e zero allo zenit.
+quiz.17|Per quale astro la parallasse è una correzione importante?|La Luna|La Polare|Il Sole|Qualsiasi stella|La Luna è vicina. La sua parallasse orizzontale è circa 1°, quella del Sole solo 0,15′.
+quiz.18|Osservi il lembo inferiore del Sole. Come applichi il semidiametro?|Lo sommo|Lo sottraggo|Lo ignoro|Sottraggo il doppio|Hai misurato fino al bordo inferiore, quindi somma metà della larghezza per arrivare al centro.
+quiz.19|Ho è 45° 20′ e Hc è 45° 12′. Qual è l'intercetta?|8 NM verso|8 NM opposta|32 NM verso|0,8 NM opposta|La differenza è 8′, cioè 8 NM. Ho è maggiore, quindi sei più vicino all'astro: verso.
+quiz.20|Come si traccia la retta dal punto dell'intercetta?|Ad angolo retto con l'azimut|Lungo l'azimut|Parallela al meridiano|Parallela all'equatore|È un piccolo tratto di un cerchio enorme intorno al GP, quindi è perpendicolare alla sua direzione.
+quiz.21|Su una carta di Mercatore, dove misuri le distanze?|Sulla scala delle latitudini, all'altezza della tua posizione|Sulla scala delle longitudini|In qualsiasi punto della scala delle latitudini|Sulla rosa dei venti|Un primo di latitudine è un miglio nautico. La scala si allunga verso i poli, quindi usa la parte alla tua altezza.
+quiz.22|Cosa ti dà una sola retta di posizione dal Sole?|Una linea su cui sei, ma non il punto|La posizione esatta|Solo la latitudine|Solo la longitudine|Per un punto nave serve una seconda retta, da un altro astro o dallo stesso più tardi.
+quiz.23|Quale angolo tra due rette dà il punto migliore?|90°|10°|30°|180°|Rette che si incrociano ad angolo retto riducono al minimo l'effetto dei piccoli errori.
+quiz.24|Al mezzogiorno locale il Sole è a sud. Ho è 60° e la declinazione è 10° N. Qual è la tua latitudine?|40° N|20° N|50° N|70° N|La distanza zenitale è 90° − 60° = 30°. Con il Sole a sud e declinazione nord, latitudine = 30° + 10° = 40° N.
+lesson.sphere|Il cielo come sfera|Coordinate per la Terra e il cielo|Immagina ogni stella fissata all'interno di una sfera enorme con la Terra al centro. L'equatore e i poli terrestri, prolungati, diventano l'equatore e i poli celesti.|Ogni astro ha un punto subastrale, il punto della Terra esattamente sotto di lui. La sua latitudine è la declinazione dell'astro. La sua longitudine è data dall'angolo orario a Greenwich, misurato verso ovest fino a 360°.|Il sestante misura quanto è alto un astro sull'orizzonte. Sottrai l'altezza da 90° e hai la distanza zenitale, cioè la tua distanza dal GP a 60 miglia nautiche per grado. Sei quindi su un cerchio intorno al GP.
+lesson.time|Tempo e angolo orario|Perché conta ogni secondo|La Terra ruota di 360° al giorno, 15° all'ora e 1′ in 4 secondi. Il GP di una stella o del Sole corre verso ovest fino a 900 nodi, quindi devi conoscere l'ora al secondo.|L'almanacco dà GHA e declinazione per ogni ora di UT, con incrementi per minuti e secondi. Per le stelle prendi il GHA di Ariete e somma lo SHA della stella.|L'angolo orario locale dice quanto l'astro è a ovest di te. Somma la tua longitudine al GHA se sei a est di Greenwich e sottraila se sei a ovest.
+lesson.altitude|Da Hs a Ho|Correggere l'altezza al sestante|La lettura del sestante è Hs. Prima togli l'errore d'indice, poi sottrai la depressione per l'altezza dell'occhio sul mare. Il risultato è l'altezza apparente, Ha.|Poi sottrai la rifrazione, perché l'aria fa apparire ogni astro troppo alto. Per Sole e Luna somma il semidiametro se hai usato il lembo inferiore, sottrailo se hai usato quello superiore. Somma la parallasse, importante soprattutto per la Luna.|Il risultato è l'altezza osservata, Ho. Le tavole dell'almanacco uniscono questi passaggi, ma conoscerli uno per uno aiuta a trovare gli errori. Prova i numeri in Correzioni di altezza.
+lesson.intercept|Il metodo dell'intercetta|Dall'altezza alla retta di posizione|Marcq Saint-Hilaire pubblicò questo metodo nel 1875. Parti da una posizione vicina a quella in cui pensi di essere. Calcola l'altezza Hc e l'azimut Zn che l'astro avrebbe da lì.|Confronta l'altezza osservata con quella calcolata. Ogni primo di differenza è un miglio nautico. Se Ho è maggiore sei più vicino al GP, quindi spostati verso l'astro. Se è minore, dalla parte opposta.|Segna quella distanza lungo l'azimut dal punto ausiliario e traccia una linea ad angolo retto. Sei da qualche parte su quella linea. Due o più rette di astri diversi danno il punto nave.
+lesson.noon|Latitudine a mezzogiorno|L'osservazione più semplice del giorno|Al mezzogiorno locale il Sole è sul tuo meridiano, esattamente a nord o a sud, e nel punto più alto. Inizia qualche minuto prima e seguilo finché smette di salire. Per la latitudine l'ora esatta non è critica.|Correggi l'altezza massima in Ho e sottraila da 90° per avere la distanza zenitale. Se latitudine e declinazione hanno lo stesso nome e tu sei più vicino al polo del Sole, sommale.|Se i nomi sono opposti, sottrai la declinazione dalla distanza zenitale. Se i nomi sono uguali ma il Sole passa tra te e il polo, sottrai la distanza zenitale dalla declinazione.
+lesson.longitude|Longitudine con il tempo|Trovare il tuo meridiano|Quando il Sole attraversa il tuo meridiano, il suo GHA è uguale alla tua longitudine ovest. Se conosci l'UT esatto di quell'istante, l'almanacco dà la longitudine.|A mezzogiorno il Sole sembra fermo, quindi l'istante esatto è difficile da cogliere. Osserva un po' prima, annota l'ora e aspetta che il Sole scenda alla stessa altezza. Il mezzogiorno è quasi a metà tra i due tempi.|Il metodo richiede un orologio preciso e una piccola correzione se la barca va veloce verso nord o sud. Un errore di 4 secondi sposta il risultato di 1′ di longitudine.
+lesson.polaris|Latitudine con la Polare|Un'osservazione al crepuscolo boreale|La Polare è a meno di 1° dal polo nord celeste e l'altezza del polo è uguale alla tua latitudine. Al crepuscolo, quando vedi stella e orizzonte, basta un'osservazione per la latitudine.|Correggi Hs in Ho come per ogni stella. Poi usa le tavole della Polare: latitudine = Ho − 1° + a0 + a1 + a2. I tre piccoli valori dipendono dall'LHA di Ariete, dalla tua latitudine e dal mese.|La Polare non è molto luminosa. Imposta sul sestante la latitudine approssimativa, guarda a nord e cerca appena sopra l'orizzonte. Nell'emisfero sud nessuna stella brillante segna il polo, quindi usa altre stelle.
+skill.distance|Misura la distanza|Apri il compasso tra due punti e portalo sulla scala delle latitudini a lato della carta, all'altezza della tua posizione. Un primo di latitudine è un miglio nautico. Non usare mai la scala delle longitudini in alto o in basso.
+skill.rose|Usa la rosa dei venti|L'anello esterno indica direzioni vere e gli azimut sono sempre veri. Allinea le parallele o la squadretta con la rosa e portale sul punto ausiliario. Declinazione magnetica e deviazione servono solo per la bussola magnetica.
+skill.sheet|Prepara il foglio di tracciamento|Scrivi la tua latitudine sul parallelo centrale. Dal centro misura la latitudine come angolo dall'orizzontale verso l'alto sul cerchio. Traccia il meridiano successivo dal punto in cui l'angolo incontra il cerchio. Ora la spaziatura è giusta per la tua latitudine.
+skill.plot|Traccia una retta di posizione|Segna il punto ausiliario e traccia l'azimut. Misura l'intercetta lungo l'azimut, verso l'astro o dalla parte opposta. In quel punto traccia una linea ad angolo retto e scrivi astro e ora.
+skill.transfer|Trasporta una retta|Per unire un'osservazione del mattino e una di mezzogiorno, sposta la prima retta lungo la rotta della distanza percorsa, tenendola parallela. Segnala con doppie frecce. Dove incrocia la seconda c'è il tuo punto nave.
