@@ -14,7 +14,7 @@ struct AboutView: View {
             TwoPane {
                 VStack(spacing: 12) {
                     LogoMark(size: 140).shadow(color: .black.opacity(0.4), radius: 16, y: 8)
-                    Text(verbatim: "AstraNav").font(.largeTitle.bold()).foregroundStyle(Aegean.foam)
+                    Text(verbatim: "Αστροναυτιλία").font(.largeTitle.bold()).foregroundStyle(Aegean.foam)
                     Text(L("app.tagline")).foregroundStyle(Aegean.secondary)
                     Text(L("about.version", version)).font(.footnote).foregroundStyle(Aegean.secondary).accessibilityIdentifier("about.version")
                     Text(verbatim: "© 2026 Meltemi Apps Ltd").font(.footnote).foregroundStyle(Aegean.secondary)

@@ -44,7 +44,7 @@ struct RootView: View {
             HStack(spacing: 12) {
                 LogoMark(size: 48)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(verbatim: "AstraNav").font(.title2.bold())
+                    Text(verbatim: "Αστροναυτιλία").font(.title2.bold())
                     Text(L("app.tagline")).font(.caption).foregroundStyle(Aegean.secondary)
                 }
             }

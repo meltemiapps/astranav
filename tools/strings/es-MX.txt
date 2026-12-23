@@ -1,8 +1,8 @@
 tab.charts|Carta y sextante
 alt.note|Las alturas están en grados y h en metros. La refracción es para 10 °C y 1010 mb. Ten cuidado por debajo de 10°, donde la refracción cambia rápido.
-about.language.body|AstraNav sigue el idioma de tu dispositivo. Puedes elegir otro idioma para la app en Configuración.
+about.language.body|Αστροναυτιλία sigue el idioma de tu dispositivo. Puedes elegir otro idioma para la app en Configuración.
 about.language.open|Abrir Configuración
-about.safety.body|AstraNav es para estudiar. No la uses como único medio de navegación. En el mar usa un almanaque vigente, cartas oficiales y tu propio criterio.
+about.safety.body|Αστροναυτιλία es para estudiar. No la uses como único medio de navegación. En el mar usa un almanaque vigente, cartas oficiales y tu propio criterio.
 quiz.title|Examen de práctica
 tab.test|Examen
 quiz.start|Empezar el examen

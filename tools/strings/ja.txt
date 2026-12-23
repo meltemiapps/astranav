@@ -123,7 +123,7 @@ quiz.start|テストを始める
 quiz.best|最高点
 quiz.attempts|受けた回数
 quiz.reset.confirm|テストの結果を消しますか？
-quiz.disclaimer|問題は Yachtmaster Ocean の理論の形式を参考にしています。AstraNav は独立したアプリで、RYA との提携や承認はありません。
+quiz.disclaimer|問題は Yachtmaster Ocean の理論の形式を参考にしています。Αστροναυτιλία は独立したアプリで、RYA との提携や承認はありません。
 quiz.progress|問題 %1$lld / %2$lld
 quiz.right|正解
 quiz.wrong|惜しい
@@ -136,14 +136,14 @@ quiz.done|終了
 quiz.review|あなたの解答
 about.version|バージョン %@
 about.safety.title|学習用アプリ
-about.safety.body|AstraNav は学習用です。唯一の航法手段として頼らないでください。海上では最新の天測暦、公式の海図、そしてご自身の判断を使ってください。
+about.safety.body|Αστροναυτιλία は学習用です。唯一の航法手段として頼らないでください。海上では最新の天測暦、公式の海図、そしてご自身の判断を使ってください。
 about.privacy.title|プライバシーを守る設計
-about.privacy.body|AstraNav はデータを収集しません。アカウント、広告、追跡はなく、完全にオフラインで動きます。カードの印とテストの結果はこのデバイスだけに保存されます。
+about.privacy.body|Αστροναυτιλία はデータを収集しません。アカウント、広告、追跡はなく、完全にオフラインで動きます。カードの印とテストの結果はこのデバイスだけに保存されます。
 about.licence.title|フリーソフトウェア
-about.licence.body|AstraNav は GNU General Public License バージョン 3 以降で公開されています。使用、研究、共有、改変が自由にできます。保証はありません。
+about.licence.body|Αστροναυτιλία は GNU General Public License バージョン 3 以降で公開されています。使用、研究、共有、改変が自由にできます。保証はありません。
 about.licence.read|ライセンスを読む
 about.language.title|言語
-about.language.body|AstraNav はデバイスの言語に従います。このアプリだけ別の言語にするには「設定」で選べます。
+about.language.body|Αστροναυτιλία はデバイスの言語に従います。このアプリだけ別の言語にするには「設定」で選べます。
 about.language.open|設定を開く
 card.celestialSphere|天球|地球を中心とする任意の大きさの仮想の球。すべての星や惑星がその上にあるように見えます。
 card.zenith|天頂|天球上で、あなたの真上にある点。

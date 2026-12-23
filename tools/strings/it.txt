@@ -123,7 +123,7 @@ quiz.start|Inizia il test
 quiz.best|Miglior risultato
 quiz.attempts|Test svolti
 quiz.reset.confirm|Cancellare i risultati dei test?
-quiz.disclaimer|Le domande seguono lo stile della teoria Yachtmaster Ocean. AstraNav è indipendente e non è affiliata alla RYA né approvata da essa.
+quiz.disclaimer|Le domande seguono lo stile della teoria Yachtmaster Ocean. Αστροναυτιλία è indipendente e non è affiliata alla RYA né approvata da essa.
 quiz.progress|Domanda %1$lld di %2$lld
 quiz.right|Esatto
 quiz.wrong|Non proprio
@@ -136,14 +136,14 @@ quiz.done|Fine
 quiz.review|Le tue risposte
 about.version|Versione %@
 about.safety.title|Un aiuto per imparare
-about.safety.body|AstraNav serve per studiare. Non usarla come unico mezzo di navigazione. In mare usa un almanacco valido, carte ufficiali e il tuo giudizio.
+about.safety.body|Αστροναυτιλία serve per studiare. Non usarla come unico mezzo di navigazione. In mare usa un almanacco valido, carte ufficiali e il tuo giudizio.
 about.privacy.title|Privata per scelta
-about.privacy.body|AstraNav non raccoglie dati. Non ha account, pubblicità o tracciamento e funziona del tutto offline. I segni sulle schede e i risultati restano su questo dispositivo.
+about.privacy.body|Αστροναυτιλία non raccoglie dati. Non ha account, pubblicità o tracciamento e funziona del tutto offline. I segni sulle schede e i risultati restano su questo dispositivo.
 about.licence.title|Software libero
-about.licence.body|AstraNav è distribuita con la GNU General Public License, versione 3 o successiva. Puoi usarla, studiarla, condividerla e modificarla. È fornita senza garanzia.
+about.licence.body|Αστροναυτιλία è distribuita con la GNU General Public License, versione 3 o successiva. Puoi usarla, studiarla, condividerla e modificarla. È fornita senza garanzia.
 about.licence.read|Leggi la licenza
 about.language.title|Lingua
-about.language.body|AstraNav segue la lingua del dispositivo. Puoi scegliere un'altra lingua per l'app in Impostazioni.
+about.language.body|Αστροναυτιλία segue la lingua del dispositivo. Puoi scegliere un'altra lingua per l'app in Impostazioni.
 about.language.open|Apri Impostazioni
 card.celestialSphere|Sfera celeste|Una sfera immaginaria di raggio qualsiasi, con la Terra al centro, sulla quale sembrano trovarsi stelle e pianeti.
 card.zenith|Zenit|Il punto della sfera celeste esattamente sopra di te.

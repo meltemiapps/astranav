@@ -1,5 +1,5 @@
 {
-  "app": "AstraNav Celestial Navigation",
+  "app": "Αστροναυτιλία: Celestial Nav",
   "bundleId": "com.meltemiapps.astranav",
   "price": "free",
   "availability": { "default": "all", "excludedTerritories": ["CHN"] },

@@ -81,7 +81,7 @@ struct LogoMark: View {
         Image("Logo").resizable().scaledToFit().frame(width: size, height: size)
             .clipShape(RoundedRectangle(cornerRadius: size * 0.225, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: size * 0.225, style: .continuous).strokeBorder(.white.opacity(0.35), lineWidth: 1))
-            .accessibilityLabel("AstraNav")
+            .accessibilityLabel("Αστροναυτιλία")
             .accessibilityIdentifier("logo")
     }
 }

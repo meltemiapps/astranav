@@ -8,43 +8,43 @@
     "el": {
      "stringUnit": {
       "state": "translated",
-      "value": "Το AstraNav ακολουθεί τη γλώσσα της συσκευής. Μπορείτε να διαλέξετε άλλη γλώσσα για την εφαρμογή στις Ρυθμίσεις."
+      "value": "Η Αστροναυτιλία ακολουθεί τη γλώσσα της συσκευής. Μπορείτε να διαλέξετε άλλη γλώσσα για την εφαρμογή στις Ρυθμίσεις."
      }
     },
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav follows the language of your device. You can choose a different language for this app in Settings."
+      "value": "Αστροναυτιλία follows the language of your device. You can choose a different language for this app in Settings."
      }
     },
     "es": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav sigue el idioma del dispositivo. Puedes elegir otro idioma para la app en Ajustes."
+      "value": "Αστροναυτιλία sigue el idioma del dispositivo. Puedes elegir otro idioma para la app en Ajustes."
      }
     },
     "es-MX": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav sigue el idioma de tu dispositivo. Puedes elegir otro idioma para la app en Configuración."
+      "value": "Αστροναυτιλία sigue el idioma de tu dispositivo. Puedes elegir otro idioma para la app en Configuración."
      }
     },
     "it": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav segue la lingua del dispositivo. Puoi scegliere un'altra lingua per l'app in Impostazioni."
+      "value": "Αστροναυτιλία segue la lingua del dispositivo. Puoi scegliere un'altra lingua per l'app in Impostazioni."
      }
     },
     "ja": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav はデバイスの言語に従います。このアプリだけ別の言語にするには「設定」で選べます。"
+      "value": "Αστροναυτιλία はデバイスの言語に従います。このアプリだけ別の言語にするには「設定」で選べます。"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav 使用设备的语言。您可以在“设置”中为本应用选择其他语言。"
+      "value": "Αστροναυτιλία 使用设备的语言。您可以在“设置”中为本应用选择其他语言。"
      }
     }
    }
@@ -149,43 +149,43 @@
     "el": {
      "stringUnit": {
       "state": "translated",
-      "value": "Το AstraNav διατίθεται με την άδεια GNU General Public License, έκδοση 3 ή νεότερη. Μπορείτε να το χρησιμοποιείτε, να το μελετάτε, να το μοιράζεστε και να το αλλάζετε. Δεν συνοδεύεται από εγγύηση."
+      "value": "Η Αστροναυτιλία διατίθεται με την άδεια GNU General Public License, έκδοση 3 ή νεότερη. Μπορείτε να τη χρησιμοποιείτε, να τη μελετάτε, να τη μοιράζεστε και να την αλλάζετε. Δεν συνοδεύεται από εγγύηση."
      }
     },
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav is released under the GNU General Public License, version 3 or later. You may use, study, share and change it. It comes with no warranty."
+      "value": "Αστροναυτιλία is released under the GNU General Public License, version 3 or later. You may use, study, share and change it. It comes with no warranty."
      }
     },
     "es": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav se publica con la GNU General Public License, versión 3 o posterior. Puedes usarla, estudiarla, compartirla y modificarla. Se ofrece sin garantía."
+      "value": "Αστροναυτιλία se publica con la GNU General Public License, versión 3 o posterior. Puedes usarla, estudiarla, compartirla y modificarla. Se ofrece sin garantía."
      }
     },
     "es-MX": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav se publica con la GNU General Public License, versión 3 o posterior. Puedes usarla, estudiarla, compartirla y modificarla. Se ofrece sin garantía."
+      "value": "Αστροναυτιλία se publica con la GNU General Public License, versión 3 o posterior. Puedes usarla, estudiarla, compartirla y modificarla. Se ofrece sin garantía."
      }
     },
     "it": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav è distribuita con la GNU General Public License, versione 3 o successiva. Puoi usarla, studiarla, condividerla e modificarla. È fornita senza garanzia."
+      "value": "Αστροναυτιλία è distribuita con la GNU General Public License, versione 3 o successiva. Puoi usarla, studiarla, condividerla e modificarla. È fornita senza garanzia."
      }
     },
     "ja": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav は GNU General Public License バージョン 3 以降で公開されています。使用、研究、共有、改変が自由にできます。保証はありません。"
+      "value": "Αστροναυτιλία は GNU General Public License バージョン 3 以降で公開されています。使用、研究、共有、改変が自由にできます。保証はありません。"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav 以 GNU 通用公共许可证第 3 版或更新版本发布。您可以使用、研究、分享和修改它。本软件不提供任何担保。"
+      "value": "Αστροναυτιλία 以 GNU 通用公共许可证第 3 版或更新版本发布。您可以使用、研究、分享和修改它。本软件不提供任何担保。"
      }
     }
    }
@@ -290,43 +290,43 @@
     "el": {
      "stringUnit": {
       "state": "translated",
-      "value": "Το AstraNav δεν συλλέγει δεδομένα. Δεν έχει λογαριασμούς, διαφημίσεις ή παρακολούθηση και δουλεύει χωρίς σύνδεση. Οι σημειώσεις στις κάρτες και τα αποτελέσματα μένουν σε αυτή τη συσκευή."
+      "value": "Η Αστροναυτιλία δεν συλλέγει δεδομένα. Δεν έχει λογαριασμούς, διαφημίσεις ή παρακολούθηση και δουλεύει χωρίς σύνδεση. Οι σημειώσεις στις κάρτες και τα αποτελέσματα μένουν σε αυτή τη συσκευή."
      }
     },
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav collects no data. It has no accounts, no adverts and no tracking, and it works fully offline. Your card marks and test results stay on this device."
+      "value": "Αστροναυτιλία collects no data. It has no accounts, no adverts and no tracking, and it works fully offline. Your card marks and test results stay on this device."
      }
     },
     "es": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav no recopila datos. No tiene cuentas, anuncios ni rastreo y funciona sin conexión. Las marcas de las tarjetas y los resultados se quedan en este dispositivo."
+      "value": "Αστροναυτιλία no recopila datos. No tiene cuentas, anuncios ni rastreo y funciona sin conexión. Las marcas de las tarjetas y los resultados se quedan en este dispositivo."
      }
     },
     "es-MX": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav no recopila datos. No tiene cuentas, anuncios ni rastreo y funciona sin conexión. Las marcas de las tarjetas y los resultados se quedan en este dispositivo."
+      "value": "Αστροναυτιλία no recopila datos. No tiene cuentas, anuncios ni rastreo y funciona sin conexión. Las marcas de las tarjetas y los resultados se quedan en este dispositivo."
      }
     },
     "it": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav non raccoglie dati. Non ha account, pubblicità o tracciamento e funziona del tutto offline. I segni sulle schede e i risultati restano su questo dispositivo."
+      "value": "Αστροναυτιλία non raccoglie dati. Non ha account, pubblicità o tracciamento e funziona del tutto offline. I segni sulle schede e i risultati restano su questo dispositivo."
      }
     },
     "ja": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav はデータを収集しません。アカウント、広告、追跡はなく、完全にオフラインで動きます。カードの印とテストの結果はこのデバイスだけに保存されます。"
+      "value": "Αστροναυτιλία はデータを収集しません。アカウント、広告、追跡はなく、完全にオフラインで動きます。カードの印とテストの結果はこのデバイスだけに保存されます。"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav 不收集任何数据。没有账户，没有广告，没有跟踪，完全可以离线使用。卡片标记和测验成绩只保存在本设备上。"
+      "value": "Αστροναυτιλία 不收集任何数据。没有账户，没有广告，没有跟踪，完全可以离线使用。卡片标记和测验成绩只保存在本设备上。"
      }
     }
    }
@@ -384,43 +384,43 @@
     "el": {
      "stringUnit": {
       "state": "translated",
-      "value": "Το AstraNav είναι για μάθηση. Μην το έχετε ως μοναδικό μέσο ναυτιλίας. Στη θάλασσα χρησιμοποιείτε ισχύον αλμανάκ, επίσημους χάρτες και τη δική σας κρίση."
+      "value": "Η Αστροναυτιλία είναι για μάθηση. Μην την έχετε ως μοναδικό μέσο ναυτιλίας. Στη θάλασσα χρησιμοποιείτε ισχύον αλμανάκ, επίσημους χάρτες και τη δική σας κρίση."
      }
     },
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav is for learning. Do not rely on it as your only means of navigation. At sea, use a current almanac, official charts and your own judgement."
+      "value": "Αστροναυτιλία is for learning. Do not rely on it as your only means of navigation. At sea, use a current almanac, official charts and your own judgement."
      }
     },
     "es": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav es para estudiar. No la uses como único medio de navegación. En la mar usa un almanaque vigente, cartas oficiales y tu propio criterio."
+      "value": "Αστροναυτιλία es para estudiar. No la uses como único medio de navegación. En la mar usa un almanaque vigente, cartas oficiales y tu propio criterio."
      }
     },
     "es-MX": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav es para estudiar. No la uses como único medio de navegación. En el mar usa un almanaque vigente, cartas oficiales y tu propio criterio."
+      "value": "Αστροναυτιλία es para estudiar. No la uses como único medio de navegación. En el mar usa un almanaque vigente, cartas oficiales y tu propio criterio."
      }
     },
     "it": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav serve per studiare. Non usarla come unico mezzo di navigazione. In mare usa un almanacco valido, carte ufficiali e il tuo giudizio."
+      "value": "Αστροναυτιλία serve per studiare. Non usarla come unico mezzo di navigazione. In mare usa un almanacco valido, carte ufficiali e il tuo giudizio."
      }
     },
     "ja": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav は学習用です。唯一の航法手段として頼らないでください。海上では最新の天測暦、公式の海図、そしてご自身の判断を使ってください。"
+      "value": "Αστροναυτιλία は学習用です。唯一の航法手段として頼らないでください。海上では最新の天測暦、公式の海図、そしてご自身の判断を使ってください。"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "AstraNav 仅供学习。请勿把它当作唯一的导航手段。在海上请使用有效的天文历、官方海图和自己的判断。"
+      "value": "Αστροναυτιλία 仅供学习。请勿把它当作唯一的导航手段。在海上请使用有效的天文历、官方海图和自己的判断。"
      }
     }
    }
@@ -16411,43 +16411,43 @@
     "el": {
      "stringUnit": {
       "state": "translated",
-      "value": "Οι ερωτήσεις ακολουθούν το ύφος της θεωρίας Yachtmaster Ocean. Το AstraNav είναι ανεξάρτητο και δεν συνδέεται με τη RYA ούτε έχει την έγκρισή της."
+      "value": "Οι ερωτήσεις ακολουθούν το ύφος της θεωρίας Yachtmaster Ocean. Η Αστροναυτιλία είναι ανεξάρτητη εφαρμογή και δεν συνδέεται με τη RYA ούτε έχει την έγκρισή της."
      }
     },
     "en": {
      "stringUnit": {
       "state": "translated",
-      "value": "The questions follow the style of Yachtmaster Ocean theory. AstraNav is independent and is not affiliated with or endorsed by the RYA."
+      "value": "The questions follow the style of Yachtmaster Ocean theory. Αστροναυτιλία is independent and is not affiliated with or endorsed by the RYA."
      }
     },
     "es": {
      "stringUnit": {
       "state": "translated",
-      "value": "Las preguntas siguen el estilo de la teoría de Yachtmaster Ocean. AstraNav es independiente y no está afiliada a la RYA ni cuenta con su respaldo."
+      "value": "Las preguntas siguen el estilo de la teoría de Yachtmaster Ocean. Αστροναυτιλία es independiente y no está afiliada a la RYA ni cuenta con su respaldo."
      }
     },
     "es-MX": {
      "stringUnit": {
       "state": "translated",
-      "value": "Las preguntas siguen el estilo de la teoría de Yachtmaster Ocean. AstraNav es independiente y no está afiliada a la RYA ni cuenta con su respaldo."
+      "value": "Las preguntas siguen el estilo de la teoría de Yachtmaster Ocean. Αστροναυτιλία es independiente y no está afiliada a la RYA ni cuenta con su respaldo."
      }
     },
     "it": {
      "stringUnit": {
       "state": "translated",
-      "value": "Le domande seguono lo stile della teoria Yachtmaster Ocean. AstraNav è indipendente e non è affiliata alla RYA né approvata da essa."
+      "value": "Le domande seguono lo stile della teoria Yachtmaster Ocean. Αστροναυτιλία è indipendente e non è affiliata alla RYA né approvata da essa."
      }
     },
     "ja": {
      "stringUnit": {
       "state": "translated",
-      "value": "問題は Yachtmaster Ocean の理論の形式を参考にしています。AstraNav は独立したアプリで、RYA との提携や承認はありません。"
+      "value": "問題は Yachtmaster Ocean の理論の形式を参考にしています。Αστροναυτιλία は独立したアプリで、RYA との提携や承認はありません。"
      }
     },
     "zh-Hans": {
      "stringUnit": {
       "state": "translated",
-      "value": "题目参照 Yachtmaster Ocean 理论课程的风格。AstraNav 是独立应用，与 RYA 没有隶属关系，也未获其认可。"
+      "value": "题目参照 Yachtmaster Ocean 理论课程的风格。Αστροναυτιλία 是独立应用，与 RYA 没有隶属关系，也未获其认可。"
      }
     }
    }

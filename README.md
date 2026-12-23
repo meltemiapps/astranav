@@ -1,4 +1,4 @@
-# AstraNav Celestial Navigation
+# Αστροναυτιλία: Celestial Nav
 
 A native iPhone and iPad app for learning celestial navigation, by Meltemi Apps Ltd.
 
@@ -24,4 +24,4 @@ Texts live in `tools/strings/*.txt` (English, Greek, Italian, Spanish, Mexican S
 
 GPL-3.0-or-later, with an additional permission for app stores. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [COPYING.APPSTORE.md](COPYING.APPSTORE.md).
 
-AstraNav is a training aid. Do not use it as your only means of navigation.
+Αστροναυτιλία is a training aid. Do not use it as your only means of navigation.

@@ -123,7 +123,7 @@ quiz.start|开始测验
 quiz.best|最好成绩
 quiz.attempts|测验次数
 quiz.reset.confirm|清除测验成绩？
-quiz.disclaimer|题目参照 Yachtmaster Ocean 理论课程的风格。AstraNav 是独立应用，与 RYA 没有隶属关系，也未获其认可。
+quiz.disclaimer|题目参照 Yachtmaster Ocean 理论课程的风格。Αστροναυτιλία 是独立应用，与 RYA 没有隶属关系，也未获其认可。
 quiz.progress|第 %1$lld 题，共 %2$lld 题
 quiz.right|正确
 quiz.wrong|不太对
@@ -136,14 +136,14 @@ quiz.done|完成
 quiz.review|您的答案
 about.version|版本 %@
 about.safety.title|学习辅助工具
-about.safety.body|AstraNav 仅供学习。请勿把它当作唯一的导航手段。在海上请使用有效的天文历、官方海图和自己的判断。
+about.safety.body|Αστροναυτιλία 仅供学习。请勿把它当作唯一的导航手段。在海上请使用有效的天文历、官方海图和自己的判断。
 about.privacy.title|注重隐私
-about.privacy.body|AstraNav 不收集任何数据。没有账户，没有广告，没有跟踪，完全可以离线使用。卡片标记和测验成绩只保存在本设备上。
+about.privacy.body|Αστροναυτιλία 不收集任何数据。没有账户，没有广告，没有跟踪，完全可以离线使用。卡片标记和测验成绩只保存在本设备上。
 about.licence.title|自由软件
-about.licence.body|AstraNav 以 GNU 通用公共许可证第 3 版或更新版本发布。您可以使用、研究、分享和修改它。本软件不提供任何担保。
+about.licence.body|Αστροναυτιλία 以 GNU 通用公共许可证第 3 版或更新版本发布。您可以使用、研究、分享和修改它。本软件不提供任何担保。
 about.licence.read|阅读许可证
 about.language.title|语言
-about.language.body|AstraNav 使用设备的语言。您可以在“设置”中为本应用选择其他语言。
+about.language.body|Αστροναυτιλία 使用设备的语言。您可以在“设置”中为本应用选择其他语言。
 about.language.open|打开设置
 card.celestialSphere|天球|以地球为中心、半径任意的假想球面，所有恒星和行星看起来都在上面。
 card.zenith|天顶|天球上位于您正上方的点。
