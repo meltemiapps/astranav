@@ -1,5 +1,7 @@
 # Αστροναυτιλία: Celestial Nav
 
+**Coming soon to the App Store.** Website: [meltemiapps.co.uk/astranav](https://meltemiapps.co.uk/astranav/)
+
 A native iPhone and iPad app for learning celestial navigation, by Meltemi Apps Ltd.
 
 - **Theory:** turnable celestial sphere, altitude correction calculator (Hs, Ha, Ho), seven lessons
